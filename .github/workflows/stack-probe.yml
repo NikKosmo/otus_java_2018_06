@@ -1,0 +1,12 @@
+name: stack-probe
+
+on:
+  pull_request:
+    branches: [master]
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cat stack-probe/VERSION
